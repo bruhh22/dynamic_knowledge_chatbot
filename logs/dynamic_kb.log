@@ -1,0 +1,888 @@
+2025-08-09 17:58:46.038 | INFO     | vector_store:_initialize_database:59 - Created new collection: dynamic_knowledge_base
+2025-08-09 17:58:55.417 | INFO     | web_scraper:_setup_selenium_local:68 - Selenium WebDriver initialized for local development
+2025-08-09 17:59:04.252 | INFO     | main_dynamic_kb:__init__:58 - Dynamic Knowledge Base initialized
+2025-08-09 17:59:04.254 | INFO     | main_dynamic_kb:_log_system_info:63 - Running in Local Environment
+2025-08-09 17:59:04.256 | INFO     | main_dynamic_kb:_log_system_info:64 - Base directory: F:\Task-6\dynamic_kb
+2025-08-09 17:59:04.259 | INFO     | main_dynamic_kb:_log_system_info:65 - Vector database: F:\Task-6\dynamic_kb\embeddings\chroma_db
+2025-08-09 17:59:04.260 | INFO     | main_dynamic_kb:_log_system_info:66 - Embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-08-09 17:59:04.279 | INFO     | main_dynamic_kb:initialize_system:71 - Initializing Dynamic Knowledge Base system...
+2025-08-09 17:59:04.287 | INFO     | main_dynamic_kb:initialize_system:75 - Created necessary directories
+2025-08-09 17:59:04.320 | INFO     | main_dynamic_kb:initialize_system:79 - Vector database initialized - Total documents: 0
+2025-08-09 17:59:04.322 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 17:59:04.322 | INFO     | main_dynamic_kb:initialize_system:86 - System initialization complete!
+2025-08-09 18:00:41.305 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: my name is shashi...
+2025-08-09 18:00:41.307 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'my name is shashi' returned 0 results
+2025-08-09 18:00:58.055 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is your name?...
+2025-08-09 18:00:58.056 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what is your name?' returned 0 results
+2025-08-09 18:01:01.858 | INFO     | main_dynamic_kb:export_knowledge_base:401 - Knowledge base exported to: F:\Task-6\dynamic_kb\kb_export_20250809_180101.json
+2025-08-09 18:01:06.365 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is your name?...
+2025-08-09 18:01:06.367 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what is your name?' returned 0 results
+2025-08-09 18:01:10.608 | INFO     | main_dynamic_kb:export_knowledge_base:401 - Knowledge base exported to: F:\Task-6\dynamic_kb\kb_export_20250809_180110.json
+2025-08-09 18:01:15.197 | INFO     | main_dynamic_kb:refresh_knowledge_base:376 - Manual knowledge base refresh triggered
+2025-08-09 18:01:15.200 | INFO     | main_dynamic_kb:update_knowledge_base:115 - Starting knowledge base update...
+2025-08-09 18:01:15.202 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:01:15.203 | INFO     | web_scraper:scrape_webpage:119 - Scraping webpage: https://en.wikipedia.org/wiki/Artificial_intelligence
+2025-08-09 18:01:17.982 | INFO     | web_scraper:scrape_webpage:119 - Scraping webpage: https://en.wikipedia.org/wiki/Machine_learning
+2025-08-09 18:01:19.884 | INFO     | web_scraper:scrape_webpage:119 - Scraping webpage: https://en.wikipedia.org/wiki/Natural_language_processing
+2025-08-09 18:02:13.711 | INFO     | vector_store:add_documents:99 - Successfully added 498 documents to vector database
+2025-08-09 18:02:13.713 | INFO     | main_dynamic_kb:_scrape_web_content:212 - Added 498 web content documents
+2025-08-09 18:02:13.715 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:02:13.874 | WARNING  | web_scraper:scrape_rss_feed:219 - RSS feed may have issues: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:02:13.875 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:02:14.877 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:02:15.435 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 25 articles from RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:02:16.439 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:02:16.936 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:02:17.939 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:02:18.332 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:02:20.490 | INFO     | vector_store:add_documents:99 - Successfully added 25 documents to vector database
+2025-08-09 18:02:20.493 | INFO     | main_dynamic_kb:_process_rss_feeds:254 - Added 25 RSS article documents
+2025-08-09 18:02:20.665 | INFO     | vector_store:backup_database:291 - Successfully backed up database to: F:\Task-6\dynamic_kb\backup_20250809_180220\vector_database_backup.json
+2025-08-09 18:02:20.668 | INFO     | main_dynamic_kb:_backup_database:267 - Database backup completed successfully
+2025-08-09 18:02:20.669 | INFO     | main_dynamic_kb:update_knowledge_base:152 - Knowledge base update complete - Added 523 new items
+2025-08-09 18:02:28.946 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is your name?...
+2025-08-09 18:02:28.947 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what is your name?' returned 0 results
+2025-08-09 18:02:43.886 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:03:14.898 | INFO     | web_scraper:scrape_webpage:119 - Scraping webpage: https://developer.mozilla.org/en-US/docs/Web/JavaScript
+2025-08-09 18:03:16.775 | INFO     | vector_store:add_documents:99 - Successfully added 7 documents to vector database
+2025-08-09 18:03:16.777 | INFO     | main_dynamic_kb:add_document_from_url:316 - Added document from URL https://developer.mozilla.org/en-US/docs/Web/JavaScript: 7 chunks
+2025-08-09 18:03:31.243 | INFO     | vector_store:search_similar:151 - Found 1 similar documents for query: what is javascript?...
+2025-08-09 18:03:31.244 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what is javascript?' returned 1 results
+2025-08-09 18:04:23.409 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is object orientend programming javascript?...
+2025-08-09 18:04:23.410 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what is object orientend programming javascript?' returned 0 results
+2025-08-09 18:04:32.116 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is object orientend programming?...
+2025-08-09 18:04:32.117 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what is object orientend programming?' returned 0 results
+2025-08-09 18:05:23.866 | INFO     | web_scraper:scrape_webpage:119 - Scraping webpage: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
+2025-08-09 18:05:24.952 | INFO     | vector_store:add_documents:99 - Successfully added 4 documents to vector database
+2025-08-09 18:05:24.954 | INFO     | main_dynamic_kb:add_document_from_url:316 - Added document from URL https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects: 4 chunks
+2025-08-09 18:05:55.700 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what are built-in object in javascript?...
+2025-08-09 18:05:55.701 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what are built-in object in javascript?' returned 0 results
+2025-08-09 18:06:06.629 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what are standard built-in object in javascript?...
+2025-08-09 18:06:06.630 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what are standard built-in object in javascript?' returned 0 results
+2025-08-09 18:06:18.066 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: Standard built-in objects...
+2025-08-09 18:06:18.067 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'Standard built-in objects' returned 0 results
+2025-08-09 18:06:21.761 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: Standard built-in objects...
+2025-08-09 18:06:21.763 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'Standard built-in objects' returned 0 results
+2025-08-09 18:06:24.800 | INFO     | main_dynamic_kb:refresh_knowledge_base:376 - Manual knowledge base refresh triggered
+2025-08-09 18:06:24.803 | INFO     | main_dynamic_kb:update_knowledge_base:115 - Starting knowledge base update...
+2025-08-09 18:06:24.810 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:06:24.811 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Artificial_intelligence
+2025-08-09 18:06:25.815 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Machine_learning
+2025-08-09 18:06:26.817 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Natural_language_processing
+2025-08-09 18:06:27.819 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:06:27.935 | WARNING  | web_scraper:scrape_rss_feed:219 - RSS feed may have issues: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:06:27.936 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:06:28.938 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:06:29.151 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 1 articles from RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:06:30.153 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:06:30.413 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:06:31.414 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:06:31.546 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:06:32.947 | INFO     | vector_store:add_documents:99 - Successfully added 1 documents to vector database
+2025-08-09 18:06:32.949 | INFO     | main_dynamic_kb:_process_rss_feeds:254 - Added 1 RSS article documents
+2025-08-09 18:06:33.138 | INFO     | vector_store:backup_database:291 - Successfully backed up database to: F:\Task-6\dynamic_kb\backup_20250809_180632\vector_database_backup.json
+2025-08-09 18:06:33.140 | INFO     | main_dynamic_kb:_backup_database:267 - Database backup completed successfully
+2025-08-09 18:06:33.142 | INFO     | main_dynamic_kb:update_knowledge_base:152 - Knowledge base update complete - Added 1 new items
+2025-08-09 18:06:35.775 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: Standard built-in objects...
+2025-08-09 18:06:35.776 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'Standard built-in objects' returned 0 results
+2025-08-09 18:06:39.092 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
+2025-08-09 18:06:40.930 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
+2025-08-09 18:06:44.932 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:07:12.286 | INFO     | main_dynamic_kb:export_knowledge_base:401 - Knowledge base exported to: F:\Task-6\dynamic_kb\kb_export_20250809_180712.json
+2025-08-09 18:07:38.333 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:09:24.441 | INFO     | main_dynamic_kb:refresh_knowledge_base:376 - Manual knowledge base refresh triggered
+2025-08-09 18:09:24.444 | INFO     | main_dynamic_kb:update_knowledge_base:115 - Starting knowledge base update...
+2025-08-09 18:09:24.446 | INFO     | doc_processor:process_file:214 - Processing file: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:09:28.058 | INFO     | doc_processor:process_file:236 - Successfully processed F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf: 78 chunks
+2025-08-09 18:09:28.059 | INFO     | doc_processor:process_directory:258 - Processed 78 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:09:37.060 | INFO     | vector_store:add_documents:99 - Successfully added 78 documents to vector database
+2025-08-09 18:09:37.061 | INFO     | main_dynamic_kb:_process_new_local_files:177 - Processed 78 new local files
+2025-08-09 18:09:37.063 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Artificial_intelligence
+2025-08-09 18:09:38.064 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Machine_learning
+2025-08-09 18:09:39.068 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Natural_language_processing
+2025-08-09 18:09:40.071 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:09:40.232 | WARNING  | web_scraper:scrape_rss_feed:219 - RSS feed may have issues: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:09:40.235 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:09:41.238 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:09:41.652 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:09:42.653 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:09:42.871 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:09:43.873 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:09:44.003 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:09:45.138 | INFO     | vector_store:backup_database:291 - Successfully backed up database to: F:\Task-6\dynamic_kb\backup_20250809_180945\vector_database_backup.json
+2025-08-09 18:09:45.141 | INFO     | main_dynamic_kb:_backup_database:267 - Database backup completed successfully
+2025-08-09 18:09:45.141 | INFO     | main_dynamic_kb:update_knowledge_base:152 - Knowledge base update complete - Added 78 new items
+2025-08-09 18:09:52.848 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:09:52.849 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:09:55.221 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:09:55.223 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:10:11.272 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:10:11.275 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:10:19.816 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: Standard built-in objects...
+2025-08-09 18:10:19.816 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'Standard built-in objects' returned 0 results
+2025-08-09 18:10:39.085 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: DataTypes...
+2025-08-09 18:10:39.085 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'DataTypes' returned 0 results
+2025-08-09 18:10:40.162 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: DataTypes...
+2025-08-09 18:10:40.163 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'DataTypes' returned 0 results
+2025-08-09 18:10:40.616 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: DataTypes...
+2025-08-09 18:10:40.618 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'DataTypes' returned 0 results
+2025-08-09 18:10:44.932 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: DataTypes...
+2025-08-09 18:10:44.933 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'DataTypes' returned 0 results
+2025-08-09 18:10:50.880 | INFO     | main_dynamic_kb:export_knowledge_base:401 - Knowledge base exported to: F:\Task-6\dynamic_kb\kb_export_20250809_181050.json
+2025-08-09 18:10:54.078 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: DataTypes...
+2025-08-09 18:10:54.079 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'DataTypes' returned 0 results
+2025-08-09 18:10:57.985 | INFO     | main_dynamic_kb:refresh_knowledge_base:376 - Manual knowledge base refresh triggered
+2025-08-09 18:10:57.987 | INFO     | main_dynamic_kb:update_knowledge_base:115 - Starting knowledge base update...
+2025-08-09 18:10:57.991 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:10:57.992 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:10:57.995 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Artificial_intelligence
+2025-08-09 18:10:58.998 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Machine_learning
+2025-08-09 18:10:59.999 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Natural_language_processing
+2025-08-09 18:11:01.002 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:11:01.123 | WARNING  | web_scraper:scrape_rss_feed:219 - RSS feed may have issues: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:11:01.125 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:11:02.128 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:11:02.506 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:11:03.508 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:11:03.833 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:11:04.835 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:11:04.982 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:11:06.178 | INFO     | vector_store:backup_database:291 - Successfully backed up database to: F:\Task-6\dynamic_kb\backup_20250809_181105\vector_database_backup.json
+2025-08-09 18:11:06.181 | INFO     | main_dynamic_kb:_backup_database:267 - Database backup completed successfully
+2025-08-09 18:11:06.182 | INFO     | main_dynamic_kb:update_knowledge_base:152 - Knowledge base update complete - Added 0 new items
+2025-08-09 18:11:09.092 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: DataTypes...
+2025-08-09 18:11:09.094 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'DataTypes' returned 0 results
+2025-08-09 18:11:38.417 | INFO     | main_dynamic_kb:refresh_knowledge_base:376 - Manual knowledge base refresh triggered
+2025-08-09 18:11:38.421 | INFO     | main_dynamic_kb:update_knowledge_base:115 - Starting knowledge base update...
+2025-08-09 18:11:38.424 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:11:38.426 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:11:38.428 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Artificial_intelligence
+2025-08-09 18:11:39.430 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Machine_learning
+2025-08-09 18:11:40.433 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Natural_language_processing
+2025-08-09 18:11:41.435 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:11:41.549 | WARNING  | web_scraper:scrape_rss_feed:219 - RSS feed may have issues: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:11:41.552 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:11:42.556 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:11:42.987 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:11:43.989 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:11:44.122 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:11:45.123 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:11:45.330 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:11:46.493 | INFO     | vector_store:backup_database:291 - Successfully backed up database to: F:\Task-6\dynamic_kb\backup_20250809_181146\vector_database_backup.json
+2025-08-09 18:11:46.495 | INFO     | main_dynamic_kb:_backup_database:267 - Database backup completed successfully
+2025-08-09 18:11:46.496 | INFO     | main_dynamic_kb:update_knowledge_base:152 - Knowledge base update complete - Added 0 new items
+2025-08-09 18:12:55.487 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: DataTypes...
+2025-08-09 18:12:55.488 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'DataTypes' returned 0 results
+2025-08-09 18:13:10.651 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: DataTypes...
+2025-08-09 18:13:10.651 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'DataTypes' returned 0 results
+2025-08-09 18:13:16.470 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
+2025-08-09 18:13:22.406 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
+2025-08-09 18:13:43.677 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what are javascript datatypes...
+2025-08-09 18:13:43.678 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what are javascript datatypes' returned 0 results
+2025-08-09 18:15:53.696 | INFO     | vector_store:_initialize_database:52 - Loaded existing collection: dynamic_knowledge_base
+2025-08-09 18:15:57.487 | INFO     | web_scraper:_setup_selenium_local:68 - Selenium WebDriver initialized for local development
+2025-08-09 18:16:19.554 | INFO     | main_dynamic_kb:__init__:58 - Dynamic Knowledge Base initialized
+2025-08-09 18:16:19.558 | INFO     | main_dynamic_kb:_log_system_info:63 - Running in Local Environment
+2025-08-09 18:16:19.561 | INFO     | main_dynamic_kb:_log_system_info:64 - Base directory: F:\Task-6\dynamic_kb
+2025-08-09 18:16:19.563 | INFO     | main_dynamic_kb:_log_system_info:65 - Vector database: F:\Task-6\dynamic_kb\embeddings\chroma_db
+2025-08-09 18:16:19.570 | INFO     | main_dynamic_kb:_log_system_info:66 - Embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-08-09 18:16:19.576 | INFO     | main_dynamic_kb:initialize_system:71 - Initializing Dynamic Knowledge Base system...
+2025-08-09 18:16:19.580 | INFO     | main_dynamic_kb:initialize_system:75 - Created necessary directories
+2025-08-09 18:16:19.757 | INFO     | main_dynamic_kb:initialize_system:79 - Vector database initialized - Total documents: 613
+2025-08-09 18:16:19.759 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:16:19.760 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:16:19.760 | INFO     | main_dynamic_kb:initialize_system:86 - System initialization complete!
+2025-08-09 18:16:34.319 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what are javascript datatypes...
+2025-08-09 18:16:34.320 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what are javascript datatypes' returned 0 results
+2025-08-09 18:16:38.386 | INFO     | main_dynamic_kb:refresh_knowledge_base:376 - Manual knowledge base refresh triggered
+2025-08-09 18:16:38.387 | INFO     | main_dynamic_kb:update_knowledge_base:115 - Starting knowledge base update...
+2025-08-09 18:16:38.391 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:16:38.393 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:16:38.395 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Artificial_intelligence
+2025-08-09 18:16:39.398 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Machine_learning
+2025-08-09 18:16:40.401 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Natural_language_processing
+2025-08-09 18:16:41.402 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:16:41.574 | WARNING  | web_scraper:scrape_rss_feed:219 - RSS feed may have issues: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:16:41.575 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:16:42.577 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:16:43.085 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 1 articles from RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:16:44.087 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:16:44.340 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:16:45.341 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:16:45.502 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:16:46.900 | INFO     | vector_store:add_documents:99 - Successfully added 1 documents to vector database
+2025-08-09 18:16:46.903 | INFO     | main_dynamic_kb:_process_rss_feeds:254 - Added 1 RSS article documents
+2025-08-09 18:16:47.064 | INFO     | vector_store:backup_database:291 - Successfully backed up database to: F:\Task-6\dynamic_kb\backup_20250809_181646\vector_database_backup.json
+2025-08-09 18:16:47.066 | INFO     | main_dynamic_kb:_backup_database:267 - Database backup completed successfully
+2025-08-09 18:16:47.066 | INFO     | main_dynamic_kb:update_knowledge_base:152 - Knowledge base update complete - Added 1 new items
+2025-08-09 18:16:54.116 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what are javascript datatypes...
+2025-08-09 18:16:54.117 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what are javascript datatypes' returned 0 results
+2025-08-09 18:17:22.135 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
+2025-08-09 18:17:27.755 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:17:27.756 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:18:12.432 | INFO     | main_dynamic_kb:__init__:58 - Dynamic Knowledge Base initialized
+2025-08-09 18:18:12.446 | INFO     | main_dynamic_kb:_log_system_info:63 - Running in Local Environment
+2025-08-09 18:18:12.492 | INFO     | main_dynamic_kb:_log_system_info:64 - Base directory: F:\Task-6\dynamic_kb
+2025-08-09 18:18:12.511 | INFO     | main_dynamic_kb:_log_system_info:65 - Vector database: F:\Task-6\dynamic_kb\embeddings\chroma_db
+2025-08-09 18:18:12.538 | INFO     | main_dynamic_kb:_log_system_info:66 - Embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-08-09 18:18:12.558 | INFO     | main_dynamic_kb:initialize_system:71 - Initializing Dynamic Knowledge Base system...
+2025-08-09 18:18:12.597 | INFO     | main_dynamic_kb:initialize_system:75 - Created necessary directories
+2025-08-09 18:18:12.677 | INFO     | main_dynamic_kb:initialize_system:79 - Vector database initialized - Total documents: 614
+2025-08-09 18:18:12.731 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:18:12.805 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:18:12.866 | INFO     | main_dynamic_kb:initialize_system:86 - System initialization complete!
+2025-08-09 18:18:23.115 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: Standard built-in objects...
+2025-08-09 18:18:23.117 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'Standard built-in objects' returned 0 results
+2025-08-09 18:18:30.305 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:18:30.309 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:19:48.217 | INFO     | vector_store:_initialize_database:52 - Loaded existing collection: dynamic_knowledge_base
+2025-08-09 18:19:52.116 | INFO     | web_scraper:_setup_selenium_local:68 - Selenium WebDriver initialized for local development
+2025-08-09 18:19:59.563 | INFO     | main_dynamic_kb:__init__:58 - Dynamic Knowledge Base initialized
+2025-08-09 18:19:59.566 | INFO     | main_dynamic_kb:_log_system_info:63 - Running in Local Environment
+2025-08-09 18:19:59.567 | INFO     | main_dynamic_kb:_log_system_info:64 - Base directory: F:\Task-6\dynamic_kb
+2025-08-09 18:19:59.567 | INFO     | main_dynamic_kb:_log_system_info:65 - Vector database: F:\Task-6\dynamic_kb\embeddings\chroma_db
+2025-08-09 18:19:59.568 | INFO     | main_dynamic_kb:_log_system_info:66 - Embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-08-09 18:19:59.572 | INFO     | main_dynamic_kb:initialize_system:71 - Initializing Dynamic Knowledge Base system...
+2025-08-09 18:19:59.580 | INFO     | main_dynamic_kb:initialize_system:75 - Created necessary directories
+2025-08-09 18:19:59.770 | INFO     | main_dynamic_kb:initialize_system:79 - Vector database initialized - Total documents: 614
+2025-08-09 18:19:59.771 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:19:59.772 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:19:59.773 | INFO     | main_dynamic_kb:initialize_system:86 - System initialization complete!
+2025-08-09 18:20:10.607 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: Hello...
+2025-08-09 18:20:10.610 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'Hello' returned 0 results
+2025-08-09 18:20:14.393 | INFO     | main_dynamic_kb:refresh_knowledge_base:376 - Manual knowledge base refresh triggered
+2025-08-09 18:20:14.397 | INFO     | main_dynamic_kb:update_knowledge_base:115 - Starting knowledge base update...
+2025-08-09 18:20:14.399 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:20:14.400 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:20:14.401 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Artificial_intelligence
+2025-08-09 18:20:15.405 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Machine_learning
+2025-08-09 18:20:16.409 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Natural_language_processing
+2025-08-09 18:20:17.410 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:20:17.570 | WARNING  | web_scraper:scrape_rss_feed:219 - RSS feed may have issues: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:20:17.571 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:20:18.572 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:20:19.008 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:20:20.010 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:20:20.228 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:20:21.229 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:20:21.731 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:20:22.923 | INFO     | vector_store:backup_database:291 - Successfully backed up database to: F:\Task-6\dynamic_kb\backup_20250809_182022\vector_database_backup.json
+2025-08-09 18:20:22.925 | INFO     | main_dynamic_kb:_backup_database:267 - Database backup completed successfully
+2025-08-09 18:20:22.926 | INFO     | main_dynamic_kb:update_knowledge_base:152 - Knowledge base update complete - Added 0 new items
+2025-08-09 18:20:42.273 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: javascript datatypes...
+2025-08-09 18:20:42.274 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'javascript datatypes' returned 0 results
+2025-08-09 18:20:48.957 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:20:48.958 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:23:23.179 | INFO     | vector_store:add_documents:99 - Successfully added 74 documents to vector database
+2025-08-09 18:23:23.182 | INFO     | main_dynamic_kb:add_document_from_text:292 - Added document from text: 74 chunks
+2025-08-09 18:23:28.084 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: javascript datatypes...
+2025-08-09 18:23:28.085 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'javascript datatypes' returned 0 results
+2025-08-09 18:23:31.193 | INFO     | main_dynamic_kb:refresh_knowledge_base:376 - Manual knowledge base refresh triggered
+2025-08-09 18:23:31.197 | INFO     | main_dynamic_kb:update_knowledge_base:115 - Starting knowledge base update...
+2025-08-09 18:23:31.199 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:23:31.200 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:23:31.202 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Artificial_intelligence
+2025-08-09 18:23:32.205 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Machine_learning
+2025-08-09 18:23:33.207 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Natural_language_processing
+2025-08-09 18:23:34.212 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:23:34.410 | WARNING  | web_scraper:scrape_rss_feed:219 - RSS feed may have issues: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:23:34.412 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:23:35.415 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:23:35.868 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:23:36.870 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:23:37.175 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:23:38.178 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:23:38.343 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:23:39.537 | INFO     | vector_store:backup_database:291 - Successfully backed up database to: F:\Task-6\dynamic_kb\backup_20250809_182339\vector_database_backup.json
+2025-08-09 18:23:39.539 | INFO     | main_dynamic_kb:_backup_database:267 - Database backup completed successfully
+2025-08-09 18:23:39.539 | INFO     | main_dynamic_kb:update_knowledge_base:152 - Knowledge base update complete - Added 0 new items
+2025-08-09 18:23:41.972 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: javascript datatypes...
+2025-08-09 18:23:41.973 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'javascript datatypes' returned 0 results
+2025-08-09 18:23:52.607 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: javascript...
+2025-08-09 18:23:52.607 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'javascript' returned 0 results
+2025-08-09 18:24:06.157 | INFO     | vector_store:add_documents:99 - Successfully added 74 documents to vector database
+2025-08-09 18:24:06.161 | INFO     | main_dynamic_kb:add_document_from_text:292 - Added document from text: 74 chunks
+2025-08-09 18:24:25.575 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:24:25.578 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:29:38.360 | INFO     | vector_store:add_documents:99 - Successfully added 4 documents to vector database
+2025-08-09 18:29:38.361 | INFO     | main_dynamic_kb:add_document_from_text:292 - Added document from text: 4 chunks
+2025-08-09 18:29:53.033 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: javascript built-in objects...
+2025-08-09 18:29:53.034 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'javascript built-in objects' returned 0 results
+2025-08-09 18:29:54.966 | INFO     | main_dynamic_kb:refresh_knowledge_base:376 - Manual knowledge base refresh triggered
+2025-08-09 18:29:54.969 | INFO     | main_dynamic_kb:update_knowledge_base:115 - Starting knowledge base update...
+2025-08-09 18:29:54.971 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:29:54.973 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:29:54.973 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Artificial_intelligence
+2025-08-09 18:29:55.979 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Machine_learning
+2025-08-09 18:29:56.984 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Natural_language_processing
+2025-08-09 18:29:58.006 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:29:58.204 | WARNING  | web_scraper:scrape_rss_feed:219 - RSS feed may have issues: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:29:58.206 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:29:59.209 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:29:59.909 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:30:00.912 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:30:01.207 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:30:02.209 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:30:02.379 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:30:03.742 | INFO     | vector_store:backup_database:291 - Successfully backed up database to: F:\Task-6\dynamic_kb\backup_20250809_183003\vector_database_backup.json
+2025-08-09 18:30:03.745 | INFO     | main_dynamic_kb:_backup_database:267 - Database backup completed successfully
+2025-08-09 18:30:03.745 | INFO     | main_dynamic_kb:update_knowledge_base:152 - Knowledge base update complete - Added 0 new items
+2025-08-09 18:30:06.790 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: javascript built-in objects...
+2025-08-09 18:30:06.791 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'javascript built-in objects' returned 0 results
+2025-08-09 18:30:23.923 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:30:23.925 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:31:43.824 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:31:43.826 | INFO     | doc_processor:process_file:214 - Processing file: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 18:31:44.922 | INFO     | doc_processor:process_file:236 - Successfully processed F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf: 41 chunks
+2025-08-09 18:31:44.923 | INFO     | doc_processor:process_directory:258 - Processed 41 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:31:50.469 | INFO     | vector_store:add_documents:99 - Successfully added 41 documents to vector database
+2025-08-09 18:31:50.474 | INFO     | main_dynamic_kb:_process_new_local_files:177 - Processed 41 new local files
+2025-08-09 18:32:07.658 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: attention is all you need...
+2025-08-09 18:32:07.658 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'attention is all you need' returned 0 results
+2025-08-09 18:32:15.442 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: attention is all you need...
+2025-08-09 18:32:15.442 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'attention is all you need' returned 0 results
+2025-08-09 18:32:16.622 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: attention is all you need...
+2025-08-09 18:32:16.623 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'attention is all you need' returned 0 results
+2025-08-09 18:32:17.831 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: attention is all you need...
+2025-08-09 18:32:17.832 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'attention is all you need' returned 0 results
+2025-08-09 18:32:51.769 | INFO     | main_dynamic_kb:export_knowledge_base:401 - Knowledge base exported to: F:\Task-6\dynamic_kb\kb_export_20250809_183251.json
+2025-08-09 18:32:56.498 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: attention is all you need...
+2025-08-09 18:32:56.500 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'attention is all you need' returned 0 results
+2025-08-09 18:33:00.131 | INFO     | main_dynamic_kb:refresh_knowledge_base:376 - Manual knowledge base refresh triggered
+2025-08-09 18:33:00.132 | INFO     | main_dynamic_kb:update_knowledge_base:115 - Starting knowledge base update...
+2025-08-09 18:33:00.134 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:33:00.136 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 18:33:00.138 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:33:00.141 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Artificial_intelligence
+2025-08-09 18:33:01.143 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Machine_learning
+2025-08-09 18:33:02.145 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Natural_language_processing
+2025-08-09 18:33:03.146 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:33:03.254 | WARNING  | web_scraper:scrape_rss_feed:219 - RSS feed may have issues: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:33:03.255 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:33:04.257 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:33:04.846 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 1 articles from RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:33:05.848 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:33:06.137 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:33:07.139 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:33:07.290 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:33:08.778 | INFO     | vector_store:add_documents:99 - Successfully added 1 documents to vector database
+2025-08-09 18:33:08.781 | INFO     | main_dynamic_kb:_process_rss_feeds:254 - Added 1 RSS article documents
+2025-08-09 18:33:09.010 | INFO     | vector_store:backup_database:291 - Successfully backed up database to: F:\Task-6\dynamic_kb\backup_20250809_183308\vector_database_backup.json
+2025-08-09 18:33:09.012 | INFO     | main_dynamic_kb:_backup_database:267 - Database backup completed successfully
+2025-08-09 18:33:09.013 | INFO     | main_dynamic_kb:update_knowledge_base:152 - Knowledge base update complete - Added 1 new items
+2025-08-09 18:33:11.584 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: attention is all you need...
+2025-08-09 18:33:11.584 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'attention is all you need' returned 0 results
+2025-08-09 18:41:30.888 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is artificial intelligence...
+2025-08-09 18:41:30.889 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what is artificial intelligence' returned 0 results
+2025-08-09 18:55:17.175 | INFO     | vector_store:add_documents:99 - Successfully added 33 documents to vector database
+2025-08-09 18:55:17.176 | INFO     | main_dynamic_kb:add_document_from_text:292 - Added document from text: 33 chunks
+2025-08-09 18:55:37.917 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: machine translation...
+2025-08-09 18:55:37.918 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'machine translation' returned 0 results
+2025-08-09 18:55:39.068 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: machine translation...
+2025-08-09 18:55:39.069 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'machine translation' returned 0 results
+2025-08-09 18:55:40.589 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: machine translation...
+2025-08-09 18:55:40.590 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'machine translation' returned 0 results
+2025-08-09 18:55:41.141 | INFO     | main_dynamic_kb:refresh_knowledge_base:376 - Manual knowledge base refresh triggered
+2025-08-09 18:55:41.145 | INFO     | main_dynamic_kb:update_knowledge_base:115 - Starting knowledge base update...
+2025-08-09 18:55:41.147 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 18:55:41.148 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 18:55:41.149 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 18:55:41.150 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Artificial_intelligence
+2025-08-09 18:55:42.153 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Machine_learning
+2025-08-09 18:55:43.154 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Natural_language_processing
+2025-08-09 18:55:44.158 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:55:44.320 | WARNING  | web_scraper:scrape_rss_feed:219 - RSS feed may have issues: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:55:44.321 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 18:55:45.324 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:55:45.813 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 18:55:46.815 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:55:47.060 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 18:55:48.062 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:55:48.226 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 18:55:50.377 | INFO     | vector_store:backup_database:291 - Successfully backed up database to: F:\Task-6\dynamic_kb\backup_20250809_185549\vector_database_backup.json
+2025-08-09 18:55:50.379 | INFO     | main_dynamic_kb:_backup_database:267 - Database backup completed successfully
+2025-08-09 18:55:50.380 | INFO     | main_dynamic_kb:update_knowledge_base:152 - Knowledge base update complete - Added 0 new items
+2025-08-09 18:55:53.986 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: machine translation...
+2025-08-09 18:55:53.987 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'machine translation' returned 0 results
+2025-08-09 19:04:50.905 | INFO     | vector_store:_initialize_database:52 - Loaded existing collection: dynamic_knowledge_base
+2025-08-09 19:04:58.272 | INFO     | web_scraper:_setup_selenium_local:68 - Selenium WebDriver initialized for local development
+2025-08-09 19:05:14.667 | INFO     | main_dynamic_kb:__init__:58 - Dynamic Knowledge Base initialized
+2025-08-09 19:05:14.670 | INFO     | main_dynamic_kb:_log_system_info:63 - Running in Local Environment
+2025-08-09 19:05:14.672 | INFO     | main_dynamic_kb:_log_system_info:64 - Base directory: F:\Task-6\dynamic_kb
+2025-08-09 19:05:14.673 | INFO     | main_dynamic_kb:_log_system_info:65 - Vector database: F:\Task-6\dynamic_kb\embeddings\chroma_db
+2025-08-09 19:05:14.679 | INFO     | main_dynamic_kb:_log_system_info:66 - Embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-08-09 19:05:14.690 | INFO     | main_dynamic_kb:initialize_system:71 - Initializing Dynamic Knowledge Base system...
+2025-08-09 19:05:14.697 | INFO     | main_dynamic_kb:initialize_system:75 - Created necessary directories
+2025-08-09 19:05:14.972 | INFO     | main_dynamic_kb:initialize_system:79 - Vector database initialized - Total documents: 841
+2025-08-09 19:05:14.973 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 19:05:14.974 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 19:05:14.975 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 19:05:14.976 | INFO     | main_dynamic_kb:initialize_system:86 - System initialization complete!
+2025-08-09 19:05:28.178 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what are javascript datatypes...
+2025-08-09 19:05:28.179 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what are javascript datatypes' returned 0 results
+2025-08-09 19:05:34.700 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 19:05:34.705 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 19:05:34.707 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 19:05:40.056 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what are javascript datatypes...
+2025-08-09 19:05:40.057 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what are javascript datatypes' returned 0 results
+2025-08-09 19:05:54.900 | INFO     | main_dynamic_kb:refresh_knowledge_base:376 - Manual knowledge base refresh triggered
+2025-08-09 19:05:54.904 | INFO     | main_dynamic_kb:update_knowledge_base:115 - Starting knowledge base update...
+2025-08-09 19:05:54.907 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 19:05:54.911 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 19:05:54.912 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 19:05:54.913 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Artificial_intelligence
+2025-08-09 19:05:55.914 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Machine_learning
+2025-08-09 19:05:56.917 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Natural_language_processing
+2025-08-09 19:05:57.918 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 19:05:58.113 | WARNING  | web_scraper:scrape_rss_feed:219 - RSS feed may have issues: https://rss.cnn.com/rss/edition.rss
+2025-08-09 19:05:58.114 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 19:05:59.116 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 19:05:59.601 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 19:06:00.603 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 19:06:01.078 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 19:06:02.081 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 19:06:02.519 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 19:06:03.768 | INFO     | vector_store:backup_database:291 - Successfully backed up database to: F:\Task-6\dynamic_kb\backup_20250809_190603\vector_database_backup.json
+2025-08-09 19:06:03.771 | INFO     | main_dynamic_kb:_backup_database:267 - Database backup completed successfully
+2025-08-09 19:06:03.771 | INFO     | main_dynamic_kb:update_knowledge_base:152 - Knowledge base update complete - Added 0 new items
+2025-08-09 19:06:10.792 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what are javascript datatypes...
+2025-08-09 19:06:10.793 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what are javascript datatypes' returned 0 results
+2025-08-09 19:28:57.014 | INFO     | vector_store:_initialize_database:52 - Loaded existing collection: dynamic_knowledge_base
+2025-08-09 19:29:02.911 | INFO     | web_scraper:_setup_selenium_local:68 - Selenium WebDriver initialized for local development
+2025-08-09 19:29:09.902 | INFO     | main_dynamic_kb:__init__:58 - Dynamic Knowledge Base initialized
+2025-08-09 19:29:09.905 | INFO     | main_dynamic_kb:_log_system_info:63 - Running in Local Environment
+2025-08-09 19:29:09.907 | INFO     | main_dynamic_kb:_log_system_info:64 - Base directory: F:\Task-6\dynamic_kb
+2025-08-09 19:29:09.908 | INFO     | main_dynamic_kb:_log_system_info:65 - Vector database: F:\Task-6\dynamic_kb\embeddings\chroma_db
+2025-08-09 19:29:09.909 | INFO     | main_dynamic_kb:_log_system_info:66 - Embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-08-09 19:29:09.915 | INFO     | main_dynamic_kb:initialize_system:71 - Initializing Dynamic Knowledge Base system...
+2025-08-09 19:29:09.921 | INFO     | main_dynamic_kb:initialize_system:75 - Created necessary directories
+2025-08-09 19:29:10.633 | INFO     | main_dynamic_kb:initialize_system:79 - Vector database initialized - Total documents: 841
+2025-08-09 19:29:10.635 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 19:29:10.637 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 19:29:10.638 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 19:29:10.638 | INFO     | main_dynamic_kb:initialize_system:86 - System initialization complete!
+2025-08-09 19:29:34.560 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is artifical intelligence...
+2025-08-09 19:29:34.561 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what is artifical intelligence' returned 0 results
+2025-08-09 19:30:00.645 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: can u explain about the paper attention is all you...
+2025-08-09 19:30:00.646 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'can u explain about the paper attention is all you need' returned 0 results
+2025-08-09 19:30:30.683 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: javascript objects...
+2025-08-09 19:30:30.684 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'javascript objects' returned 0 results
+2025-08-09 19:30:37.031 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 19:30:37.032 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 19:30:37.033 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 19:30:44.447 | INFO     | main_dynamic_kb:refresh_knowledge_base:376 - Manual knowledge base refresh triggered
+2025-08-09 19:30:44.449 | INFO     | main_dynamic_kb:update_knowledge_base:115 - Starting knowledge base update...
+2025-08-09 19:30:44.453 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 19:30:44.454 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 19:30:44.458 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 19:30:44.461 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Artificial_intelligence
+2025-08-09 19:30:45.464 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Machine_learning
+2025-08-09 19:30:46.468 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Natural_language_processing
+2025-08-09 19:30:47.471 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 19:30:47.654 | WARNING  | web_scraper:scrape_rss_feed:219 - RSS feed may have issues: https://rss.cnn.com/rss/edition.rss
+2025-08-09 19:30:47.656 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 19:30:48.661 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 19:30:49.074 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 1 articles from RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 19:30:50.077 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 19:30:50.424 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 19:30:51.425 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 19:30:51.595 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 19:30:53.199 | INFO     | vector_store:add_documents:99 - Successfully added 1 documents to vector database
+2025-08-09 19:30:53.200 | INFO     | main_dynamic_kb:_process_rss_feeds:254 - Added 1 RSS article documents
+2025-08-09 19:30:53.456 | INFO     | vector_store:backup_database:291 - Successfully backed up database to: F:\Task-6\dynamic_kb\backup_20250809_193053\vector_database_backup.json
+2025-08-09 19:30:53.459 | INFO     | main_dynamic_kb:_backup_database:267 - Database backup completed successfully
+2025-08-09 19:30:53.460 | INFO     | main_dynamic_kb:update_knowledge_base:152 - Knowledge base update complete - Added 1 new items
+2025-08-09 19:32:23.101 | INFO     | vector_store:search_similar:151 - Found 1 similar documents for query: what is javascript...
+2025-08-09 19:32:23.102 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what is javascript' returned 1 results
+2025-08-09 19:32:35.693 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is javascript dataypes...
+2025-08-09 19:32:35.694 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what is javascript dataypes' returned 0 results
+2025-08-09 19:32:51.960 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: how are you?...
+2025-08-09 19:32:51.964 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'how are you?' returned 0 results
+2025-08-09 19:33:03.247 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is attention?...
+2025-08-09 19:33:03.249 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what is attention?' returned 0 results
+2025-08-09 20:07:25.954 | INFO     | vector_store:_initialize_database:52 - Loaded existing collection: dynamic_knowledge_base
+2025-08-09 20:07:30.517 | INFO     | web_scraper:_setup_selenium_local:68 - Selenium WebDriver initialized for local development
+2025-08-09 20:07:50.693 | INFO     | main_dynamic_kb:__init__:58 - Dynamic Knowledge Base initialized
+2025-08-09 20:07:50.698 | INFO     | main_dynamic_kb:_log_system_info:63 - Running in Local Environment
+2025-08-09 20:07:50.699 | INFO     | main_dynamic_kb:_log_system_info:64 - Base directory: F:\Task-6\dynamic_kb
+2025-08-09 20:07:50.701 | INFO     | main_dynamic_kb:_log_system_info:65 - Vector database: F:\Task-6\dynamic_kb\embeddings\chroma_db
+2025-08-09 20:07:50.703 | INFO     | main_dynamic_kb:_log_system_info:66 - Embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-08-09 20:07:50.708 | INFO     | main_dynamic_kb:initialize_system:71 - Initializing Dynamic Knowledge Base system...
+2025-08-09 20:07:50.714 | INFO     | main_dynamic_kb:initialize_system:75 - Created necessary directories
+2025-08-09 20:07:51.035 | INFO     | main_dynamic_kb:initialize_system:79 - Vector database initialized - Total documents: 842
+2025-08-09 20:07:51.037 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 20:07:51.038 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 20:07:51.039 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 20:07:51.040 | INFO     | main_dynamic_kb:initialize_system:86 - System initialization complete!
+2025-08-09 20:07:58.912 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what are javascript datatypes...
+2025-08-09 20:07:58.913 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what are javascript datatypes' returned 0 results
+2025-08-09 20:08:21.657 | INFO     | main_dynamic_kb:refresh_knowledge_base:376 - Manual knowledge base refresh triggered
+2025-08-09 20:08:21.658 | INFO     | main_dynamic_kb:update_knowledge_base:115 - Starting knowledge base update...
+2025-08-09 20:08:21.662 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 20:08:21.666 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 20:08:21.669 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 20:08:21.670 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Artificial_intelligence
+2025-08-09 20:08:22.673 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Machine_learning
+2025-08-09 20:08:23.675 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Natural_language_processing
+2025-08-09 20:08:24.678 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 20:08:24.858 | WARNING  | web_scraper:scrape_rss_feed:219 - RSS feed may have issues: https://rss.cnn.com/rss/edition.rss
+2025-08-09 20:08:24.860 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 20:08:25.863 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 20:08:26.139 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 1 articles from RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 20:08:27.141 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 20:08:27.613 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 20:08:28.614 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 20:08:28.992 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 20:08:30.547 | INFO     | vector_store:add_documents:99 - Successfully added 1 documents to vector database
+2025-08-09 20:08:30.556 | INFO     | main_dynamic_kb:_process_rss_feeds:254 - Added 1 RSS article documents
+2025-08-09 20:08:30.769 | INFO     | vector_store:backup_database:291 - Successfully backed up database to: F:\Task-6\dynamic_kb\backup_20250809_200830\vector_database_backup.json
+2025-08-09 20:08:30.771 | INFO     | main_dynamic_kb:_backup_database:267 - Database backup completed successfully
+2025-08-09 20:08:30.772 | INFO     | main_dynamic_kb:update_knowledge_base:152 - Knowledge base update complete - Added 1 new items
+2025-08-09 20:09:35.308 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 20:09:35.312 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 20:09:35.315 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 20:13:07.855 | INFO     | vector_store:_initialize_database:52 - Loaded existing collection: dynamic_knowledge_base
+2025-08-09 20:13:11.812 | INFO     | web_scraper:_setup_selenium_local:68 - Selenium WebDriver initialized for local development
+2025-08-09 20:13:20.361 | INFO     | main_dynamic_kb:__init__:58 - Dynamic Knowledge Base initialized
+2025-08-09 20:13:20.362 | INFO     | main_dynamic_kb:_log_system_info:63 - Running in Local Environment
+2025-08-09 20:13:20.365 | INFO     | main_dynamic_kb:_log_system_info:64 - Base directory: F:\Task-6\dynamic_kb
+2025-08-09 20:13:20.366 | INFO     | main_dynamic_kb:_log_system_info:65 - Vector database: F:\Task-6\dynamic_kb\embeddings\chroma_db
+2025-08-09 20:13:20.369 | INFO     | main_dynamic_kb:_log_system_info:66 - Embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-08-09 20:13:20.381 | INFO     | main_dynamic_kb:initialize_system:71 - Initializing Dynamic Knowledge Base system...
+2025-08-09 20:13:20.383 | INFO     | main_dynamic_kb:initialize_system:75 - Created necessary directories
+2025-08-09 20:13:20.657 | INFO     | main_dynamic_kb:initialize_system:79 - Vector database initialized - Total documents: 843
+2025-08-09 20:13:20.659 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 20:13:20.660 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 20:13:20.661 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 20:13:20.661 | INFO     | main_dynamic_kb:initialize_system:86 - System initialization complete!
+2025-08-09 20:13:33.485 | INFO     | vector_store:search_similar:151 - Found 1 similar documents for query: what is javascript...
+2025-08-09 20:13:33.486 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what is javascript' returned 1 results
+2025-08-09 20:13:47.568 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is javascript datatypes...
+2025-08-09 20:13:47.569 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what is javascript datatypes' returned 0 results
+2025-08-09 20:19:28.023 | INFO     | vector_store:_initialize_database:52 - Loaded existing collection: dynamic_knowledge_base
+2025-08-09 20:19:31.858 | INFO     | web_scraper:_setup_selenium_local:68 - Selenium WebDriver initialized for local development
+2025-08-09 20:19:38.361 | INFO     | main_dynamic_kb:__init__:58 - Dynamic Knowledge Base initialized
+2025-08-09 20:19:38.365 | INFO     | main_dynamic_kb:_log_system_info:63 - Running in Local Environment
+2025-08-09 20:19:38.366 | INFO     | main_dynamic_kb:_log_system_info:64 - Base directory: F:\Task-6\dynamic_kb
+2025-08-09 20:19:38.367 | INFO     | main_dynamic_kb:_log_system_info:65 - Vector database: F:\Task-6\dynamic_kb\embeddings\chroma_db
+2025-08-09 20:19:38.368 | INFO     | main_dynamic_kb:_log_system_info:66 - Embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-08-09 20:19:38.372 | INFO     | main_dynamic_kb:initialize_system:71 - Initializing Dynamic Knowledge Base system...
+2025-08-09 20:19:38.380 | INFO     | main_dynamic_kb:initialize_system:75 - Created necessary directories
+2025-08-09 20:19:38.651 | INFO     | main_dynamic_kb:initialize_system:79 - Vector database initialized - Total documents: 843
+2025-08-09 20:19:38.655 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 20:19:38.658 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 20:19:38.659 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 20:19:38.660 | INFO     | main_dynamic_kb:initialize_system:86 - System initialization complete!
+2025-08-09 20:19:47.011 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: DataTypes...
+2025-08-09 20:19:47.012 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'DataTypes' returned 0 results
+2025-08-09 20:19:51.971 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: Data Types...
+2025-08-09 20:19:51.973 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'Data Types' returned 0 results
+2025-08-09 20:19:56.493 | INFO     | main_dynamic_kb:refresh_knowledge_base:376 - Manual knowledge base refresh triggered
+2025-08-09 20:19:56.496 | INFO     | main_dynamic_kb:update_knowledge_base:115 - Starting knowledge base update...
+2025-08-09 20:19:56.499 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 20:19:56.501 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 20:19:56.511 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 20:19:56.514 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Artificial_intelligence
+2025-08-09 20:19:57.517 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Machine_learning
+2025-08-09 20:19:58.520 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Natural_language_processing
+2025-08-09 20:19:59.523 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 20:19:59.730 | WARNING  | web_scraper:scrape_rss_feed:219 - RSS feed may have issues: https://rss.cnn.com/rss/edition.rss
+2025-08-09 20:19:59.731 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 20:20:00.734 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 20:20:01.167 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 20:20:02.169 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 20:20:02.496 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 20:20:03.498 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 20:20:03.655 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 20:20:04.910 | INFO     | vector_store:backup_database:291 - Successfully backed up database to: F:\Task-6\dynamic_kb\backup_20250809_202004\vector_database_backup.json
+2025-08-09 20:20:04.913 | INFO     | main_dynamic_kb:_backup_database:267 - Database backup completed successfully
+2025-08-09 20:20:04.913 | INFO     | main_dynamic_kb:update_knowledge_base:152 - Knowledge base update complete - Added 0 new items
+2025-08-09 20:26:13.084 | INFO     | vector_store:_initialize_database:52 - Loaded existing collection: dynamic_knowledge_base
+2025-08-09 20:26:16.985 | INFO     | web_scraper:_setup_selenium_local:68 - Selenium WebDriver initialized for local development
+2025-08-09 20:26:33.841 | INFO     | main_dynamic_kb:__init__:58 - Dynamic Knowledge Base initialized
+2025-08-09 20:26:33.845 | INFO     | main_dynamic_kb:_log_system_info:63 - Running in Local Environment
+2025-08-09 20:26:33.846 | INFO     | main_dynamic_kb:_log_system_info:64 - Base directory: F:\Task-6\dynamic_kb
+2025-08-09 20:26:33.847 | INFO     | main_dynamic_kb:_log_system_info:65 - Vector database: F:\Task-6\dynamic_kb\embeddings\chroma_db
+2025-08-09 20:26:33.848 | INFO     | main_dynamic_kb:_log_system_info:66 - Embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-08-09 20:26:33.854 | INFO     | main_dynamic_kb:initialize_system:71 - Initializing Dynamic Knowledge Base system...
+2025-08-09 20:26:33.862 | INFO     | main_dynamic_kb:initialize_system:75 - Created necessary directories
+2025-08-09 20:26:34.139 | INFO     | main_dynamic_kb:initialize_system:79 - Vector database initialized - Total documents: 843
+2025-08-09 20:26:34.141 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 20:26:34.143 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 20:26:34.143 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 20:26:34.144 | INFO     | main_dynamic_kb:initialize_system:86 - System initialization complete!
+2025-08-09 20:26:49.647 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: javascript datatypes...
+2025-08-09 20:26:49.650 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'javascript datatypes' returned 0 results
+2025-08-09 20:27:15.955 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: javascript...
+2025-08-09 20:27:15.955 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'javascript' returned 0 results
+2025-08-09 20:27:22.619 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: javascript...
+2025-08-09 20:27:22.626 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'javascript' returned 0 results
+2025-08-09 20:27:34.006 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: Standard built-in objects...
+2025-08-09 20:27:34.007 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'Standard built-in objects' returned 0 results
+2025-08-09 20:27:40.944 | INFO     | main_dynamic_kb:export_knowledge_base:401 - Knowledge base exported to: F:\Task-6\dynamic_kb\kb_export_20250809_202740.json
+2025-08-09 20:27:42.739 | INFO     | main_dynamic_kb:refresh_knowledge_base:376 - Manual knowledge base refresh triggered
+2025-08-09 20:27:42.743 | INFO     | main_dynamic_kb:update_knowledge_base:115 - Starting knowledge base update...
+2025-08-09 20:27:42.746 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 20:27:42.748 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 20:27:42.750 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 20:27:42.751 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Artificial_intelligence
+2025-08-09 20:27:43.754 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Machine_learning
+2025-08-09 20:27:44.755 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Natural_language_processing
+2025-08-09 20:27:45.758 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 20:27:45.948 | WARNING  | web_scraper:scrape_rss_feed:219 - RSS feed may have issues: https://rss.cnn.com/rss/edition.rss
+2025-08-09 20:27:45.951 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 20:27:46.953 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 20:27:47.179 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 20:27:48.181 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 20:27:48.496 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 20:27:49.498 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 20:27:49.668 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 20:27:50.901 | INFO     | vector_store:backup_database:291 - Successfully backed up database to: F:\Task-6\dynamic_kb\backup_20250809_202750\vector_database_backup.json
+2025-08-09 20:27:50.903 | INFO     | main_dynamic_kb:_backup_database:267 - Database backup completed successfully
+2025-08-09 20:27:50.904 | INFO     | main_dynamic_kb:update_knowledge_base:152 - Knowledge base update complete - Added 0 new items
+2025-08-09 20:28:06.190 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: javascript datatypes...
+2025-08-09 20:28:06.191 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'javascript datatypes' returned 0 results
+2025-08-09 20:28:24.739 | INFO     | web_scraper:scrape_webpage:119 - Scraping webpage: https://www.perplexity.ai/search/tasks-1-use-three-different-op-c2GImd_4R6Wa358EpKCv8Q?0=d
+2025-08-09 20:28:24.926 | ERROR    | web_scraper:scrape_webpage:127 - Error scraping https://www.perplexity.ai/search/tasks-1-use-three-different-op-c2GImd_4R6Wa358EpKCv8Q?0=d: 403 Client Error: Forbidden for url: https://www.perplexity.ai/search/tasks-1-use-three-different-op-c2GImd_4R6Wa358EpKCv8Q?0=d
+2025-08-09 20:28:29.351 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 20:28:29.354 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 20:28:29.357 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 20:30:07.405 | INFO     | vector_store:search_similar:151 - Found 1 similar documents for query: what is natural language processing...
+2025-08-09 20:30:07.406 | INFO     | main_dynamic_kb:search_knowledge_base:277 - Search query: 'what is natural language processing' returned 1 results
+2025-08-09 20:38:59.554 | INFO     | vector_store:_initialize_database:52 - Loaded existing collection: dynamic_knowledge_base
+2025-08-09 20:39:03.588 | INFO     | web_scraper:_setup_selenium_local:68 - Selenium WebDriver initialized for local development
+2025-08-09 20:39:11.625 | INFO     | main_dynamic_kb:__init__:52 - Dynamic Knowledge Base initialized
+2025-08-09 20:39:11.631 | INFO     | main_dynamic_kb:_log_system_info:57 - Running in Local Environment
+2025-08-09 20:39:11.632 | INFO     | main_dynamic_kb:_log_system_info:58 - Base directory: F:\Task-6\dynamic_kb
+2025-08-09 20:39:11.633 | INFO     | main_dynamic_kb:_log_system_info:59 - Vector database: F:\Task-6\dynamic_kb\embeddings\chroma_db
+2025-08-09 20:39:11.636 | INFO     | main_dynamic_kb:_log_system_info:60 - Embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-08-09 20:39:11.640 | INFO     | main_dynamic_kb:initialize_system:65 - Initializing Dynamic Knowledge Base system...
+2025-08-09 20:39:11.647 | INFO     | main_dynamic_kb:initialize_system:69 - Created necessary directories
+2025-08-09 20:39:11.845 | INFO     | main_dynamic_kb:initialize_system:73 - Vector database initialized - Total documents: 843
+2025-08-09 20:39:11.847 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 20:39:11.848 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 20:39:11.849 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 20:39:11.850 | INFO     | main_dynamic_kb:initialize_system:80 - System initialization complete!
+2025-08-09 20:39:21.825 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: DataTypes...
+2025-08-09 20:39:21.835 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'DataTypes' returned 0 results
+2025-08-09 20:39:29.940 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 20:39:29.943 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 20:39:29.947 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 20:42:06.465 | INFO     | vector_store:_initialize_database:52 - Loaded existing collection: dynamic_knowledge_base
+2025-08-09 20:42:11.314 | INFO     | web_scraper:_setup_selenium_local:68 - Selenium WebDriver initialized for local development
+2025-08-09 20:42:20.164 | INFO     | main_dynamic_kb:__init__:52 - Dynamic Knowledge Base initialized
+2025-08-09 20:42:20.167 | INFO     | main_dynamic_kb:_log_system_info:57 - Running in Local Environment
+2025-08-09 20:42:20.169 | INFO     | main_dynamic_kb:_log_system_info:58 - Base directory: F:\Task-6\dynamic_kb
+2025-08-09 20:42:20.170 | INFO     | main_dynamic_kb:_log_system_info:59 - Vector database: F:\Task-6\dynamic_kb\embeddings\chroma_db
+2025-08-09 20:42:20.171 | INFO     | main_dynamic_kb:_log_system_info:60 - Embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-08-09 20:42:20.175 | INFO     | main_dynamic_kb:initialize_system:65 - Initializing Dynamic Knowledge Base system...
+2025-08-09 20:42:20.186 | INFO     | main_dynamic_kb:initialize_system:69 - Created necessary directories
+2025-08-09 20:42:20.388 | INFO     | main_dynamic_kb:initialize_system:73 - Vector database initialized - Total documents: 843
+2025-08-09 20:42:20.389 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 20:42:20.390 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 20:42:20.391 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 20:42:20.392 | INFO     | main_dynamic_kb:initialize_system:80 - System initialization complete!
+2025-08-09 20:42:31.953 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what are javascript datatypes...
+2025-08-09 20:42:31.954 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'what are javascript datatypes' returned 0 results
+2025-08-09 20:46:59.020 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: Knowledge representation...
+2025-08-09 20:46:59.020 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'Knowledge representation' returned 0 results
+2025-08-09 20:47:23.438 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: Artificial intelligence...
+2025-08-09 20:47:23.439 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'Artificial intelligence' returned 0 results
+2025-08-09 20:48:10.439 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what are classifiers?...
+2025-08-09 20:48:10.439 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'what are classifiers?' returned 0 results
+2025-08-09 20:48:35.305 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is artifical neural networks...
+2025-08-09 20:48:35.306 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'what is artifical neural networks' returned 0 results
+2025-08-09 20:52:38.309 | INFO     | main_dynamic_kb:__init__:52 - Dynamic Knowledge Base initialized
+2025-08-09 20:52:38.311 | INFO     | main_dynamic_kb:_log_system_info:57 - Running in Local Environment
+2025-08-09 20:52:38.313 | INFO     | main_dynamic_kb:_log_system_info:58 - Base directory: F:\Task-6\dynamic_kb
+2025-08-09 20:52:38.314 | INFO     | main_dynamic_kb:_log_system_info:59 - Vector database: F:\Task-6\dynamic_kb\embeddings\chroma_db
+2025-08-09 20:52:38.315 | INFO     | main_dynamic_kb:_log_system_info:60 - Embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-08-09 20:52:38.316 | INFO     | main_dynamic_kb:initialize_system:65 - Initializing Dynamic Knowledge Base system...
+2025-08-09 20:52:38.321 | INFO     | main_dynamic_kb:initialize_system:69 - Created necessary directories
+2025-08-09 20:52:38.373 | INFO     | main_dynamic_kb:initialize_system:73 - Vector database initialized - Total documents: 843
+2025-08-09 20:52:38.375 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 20:52:38.376 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 20:52:38.377 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 20:52:38.378 | INFO     | main_dynamic_kb:initialize_system:80 - System initialization complete!
+2025-08-09 20:52:51.045 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is artifical intelligence...
+2025-08-09 20:52:51.046 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'what is artifical intelligence' returned 0 results
+2025-08-09 21:08:39.794 | INFO     | vector_store:_initialize_database:59 - Created new collection: dynamic_knowledge_base
+2025-08-09 21:08:44.428 | INFO     | web_scraper:_setup_selenium_local:68 - Selenium WebDriver initialized for local development
+2025-08-09 21:08:52.358 | INFO     | main_dynamic_kb:__init__:52 - Dynamic Knowledge Base initialized
+2025-08-09 21:08:52.361 | INFO     | main_dynamic_kb:_log_system_info:57 - Running in Local Environment
+2025-08-09 21:08:52.364 | INFO     | main_dynamic_kb:_log_system_info:58 - Base directory: F:\Task-6\dynamic_kb
+2025-08-09 21:08:52.365 | INFO     | main_dynamic_kb:_log_system_info:59 - Vector database: F:\Task-6\dynamic_kb\embeddings\chroma_db
+2025-08-09 21:08:52.374 | INFO     | main_dynamic_kb:_log_system_info:60 - Embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-08-09 21:08:52.378 | INFO     | main_dynamic_kb:initialize_system:65 - Initializing Dynamic Knowledge Base system...
+2025-08-09 21:08:52.383 | INFO     | main_dynamic_kb:initialize_system:69 - Created necessary directories
+2025-08-09 21:08:52.421 | INFO     | main_dynamic_kb:initialize_system:73 - Vector database initialized - Total documents: 0
+2025-08-09 21:08:52.422 | INFO     | doc_processor:process_file:214 - Processing file: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 21:08:57.820 | INFO     | doc_processor:process_file:236 - Successfully processed F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf: 78 chunks
+2025-08-09 21:08:57.826 | INFO     | doc_processor:process_file:214 - Processing file: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 21:08:58.662 | INFO     | doc_processor:process_file:236 - Successfully processed F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf: 41 chunks
+2025-08-09 21:08:58.665 | INFO     | doc_processor:process_directory:258 - Processed 119 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 21:09:12.480 | INFO     | vector_store:add_documents:99 - Successfully added 119 documents to vector database
+2025-08-09 21:09:12.484 | INFO     | main_dynamic_kb:process_initial_documents:102 - Added 119 initial documents to vector database
+2025-08-09 21:09:12.486 | INFO     | main_dynamic_kb:initialize_system:78 - Processed 119 initial documents
+2025-08-09 21:09:12.488 | INFO     | main_dynamic_kb:initialize_system:80 - System initialization complete!
+2025-08-09 21:09:26.734 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what are javascript datatypes...
+2025-08-09 21:09:26.735 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'what are javascript datatypes' returned 0 results
+2025-08-09 21:09:33.311 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 21:09:33.313 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 21:09:33.315 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 21:09:41.040 | INFO     | main_dynamic_kb:refresh_knowledge_base:370 - Manual knowledge base refresh triggered
+2025-08-09 21:09:41.043 | INFO     | main_dynamic_kb:update_knowledge_base:109 - Starting knowledge base update...
+2025-08-09 21:09:41.046 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-09 21:09:41.050 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-09 21:09:41.053 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-09 21:09:41.056 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Artificial_intelligence
+2025-08-09 21:09:42.060 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Machine_learning
+2025-08-09 21:09:43.062 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Natural_language_processing
+2025-08-09 21:09:44.064 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 21:09:44.239 | WARNING  | web_scraper:scrape_rss_feed:219 - RSS feed may have issues: https://rss.cnn.com/rss/edition.rss
+2025-08-09 21:09:44.241 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-09 21:09:45.244 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 21:09:45.837 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 3 articles from RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-09 21:09:46.840 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 21:09:47.286 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-09 21:09:48.287 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 21:09:48.644 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-09 21:09:50.109 | INFO     | vector_store:add_documents:99 - Successfully added 3 documents to vector database
+2025-08-09 21:09:50.119 | INFO     | main_dynamic_kb:_process_rss_feeds:248 - Added 3 RSS article documents
+2025-08-09 21:09:50.202 | INFO     | vector_store:backup_database:291 - Successfully backed up database to: F:\Task-6\dynamic_kb\backup_20250809_210950\vector_database_backup.json
+2025-08-09 21:09:50.207 | INFO     | main_dynamic_kb:_backup_database:261 - Database backup completed successfully
+2025-08-09 21:09:50.208 | INFO     | main_dynamic_kb:update_knowledge_base:146 - Knowledge base update complete - Added 3 new items
+2025-08-09 21:10:52.655 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is javascript datatypes...
+2025-08-09 21:10:52.656 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'what is javascript datatypes' returned 0 results
+2025-08-09 21:12:19.603 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is machine learning...
+2025-08-09 21:12:19.604 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'what is machine learning' returned 0 results
+2025-08-09 21:12:25.242 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is machine learning?...
+2025-08-09 21:12:25.243 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'what is machine learning?' returned 0 results
+2025-08-09 21:21:02.068 | INFO     | vector_store:search_similar:151 - Found 1 similar documents for query: what is Javascript?...
+2025-08-09 21:21:02.070 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'what is Javascript?' returned 1 results
+2025-08-11 14:20:10.412 | INFO     | vector_store:_initialize_database:52 - Loaded existing collection: dynamic_knowledge_base
+2025-08-11 14:20:21.558 | INFO     | web_scraper:_setup_selenium_local:68 - Selenium WebDriver initialized for local development
+2025-08-11 14:21:09.726 | INFO     | main_dynamic_kb:__init__:52 - Dynamic Knowledge Base initialized
+2025-08-11 14:21:09.736 | INFO     | main_dynamic_kb:_log_system_info:57 - Running in Local Environment
+2025-08-11 14:21:09.745 | INFO     | main_dynamic_kb:_log_system_info:58 - Base directory: F:\Task-6\dynamic_kb
+2025-08-11 14:21:09.748 | INFO     | main_dynamic_kb:_log_system_info:59 - Vector database: F:\Task-6\dynamic_kb\embeddings\chroma_db
+2025-08-11 14:21:09.750 | INFO     | main_dynamic_kb:_log_system_info:60 - Embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-08-11 14:21:09.753 | INFO     | main_dynamic_kb:initialize_system:65 - Initializing Dynamic Knowledge Base system...
+2025-08-11 14:21:09.766 | INFO     | main_dynamic_kb:initialize_system:69 - Created necessary directories
+2025-08-11 14:21:10.152 | INFO     | main_dynamic_kb:initialize_system:73 - Vector database initialized - Total documents: 122
+2025-08-11 14:21:10.155 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-11 14:21:10.156 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-11 14:21:10.157 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-11 14:21:10.158 | INFO     | main_dynamic_kb:initialize_system:80 - System initialization complete!
+2025-08-11 14:22:18.400 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what are javascript datatypes...
+2025-08-11 14:22:18.401 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'what are javascript datatypes' returned 0 results
+2025-08-11 14:33:38.208 | INFO     | vector_store:_initialize_database:52 - Loaded existing collection: dynamic_knowledge_base
+2025-08-11 14:33:43.033 | INFO     | web_scraper:_setup_selenium_local:68 - Selenium WebDriver initialized for local development
+2025-08-11 14:33:57.953 | INFO     | main_dynamic_kb:__init__:52 - Dynamic Knowledge Base initialized
+2025-08-11 14:33:57.963 | INFO     | main_dynamic_kb:_log_system_info:57 - Running in Local Environment
+2025-08-11 14:33:57.965 | INFO     | main_dynamic_kb:_log_system_info:58 - Base directory: F:\Task-6\dynamic_kb
+2025-08-11 14:33:57.966 | INFO     | main_dynamic_kb:_log_system_info:59 - Vector database: F:\Task-6\dynamic_kb\embeddings\chroma_db
+2025-08-11 14:33:57.972 | INFO     | main_dynamic_kb:_log_system_info:60 - Embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-08-11 14:33:57.980 | INFO     | main_dynamic_kb:initialize_system:65 - Initializing Dynamic Knowledge Base system...
+2025-08-11 14:33:57.983 | INFO     | main_dynamic_kb:initialize_system:69 - Created necessary directories
+2025-08-11 14:33:58.107 | INFO     | main_dynamic_kb:initialize_system:73 - Vector database initialized - Total documents: 122
+2025-08-11 14:33:58.110 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-11 14:33:58.111 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-11 14:33:58.112 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-11 14:33:58.112 | INFO     | main_dynamic_kb:initialize_system:80 - System initialization complete!
+2025-08-11 14:34:04.527 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what are javascript datatypes...
+2025-08-11 14:34:04.528 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'what are javascript datatypes' returned 0 results
+2025-08-11 14:34:07.183 | INFO     | main_dynamic_kb:refresh_knowledge_base:370 - Manual knowledge base refresh triggered
+2025-08-11 14:34:07.184 | INFO     | main_dynamic_kb:update_knowledge_base:109 - Starting knowledge base update...
+2025-08-11 14:34:07.188 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-11 14:34:07.195 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-11 14:34:07.198 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-11 14:34:07.199 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Artificial_intelligence
+2025-08-11 14:34:08.201 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Machine_learning
+2025-08-11 14:34:09.202 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Natural_language_processing
+2025-08-11 14:34:10.205 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-11 14:34:10.423 | WARNING  | web_scraper:scrape_rss_feed:219 - RSS feed may have issues: https://rss.cnn.com/rss/edition.rss
+2025-08-11 14:34:10.427 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-11 14:34:11.429 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-11 14:34:11.980 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 28 articles from RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-11 14:34:12.983 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-11 14:34:14.032 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 50 articles from RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-11 14:34:15.036 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-11 14:34:16.131 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 50 articles from RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-11 14:34:43.717 | INFO     | vector_store:add_documents:99 - Successfully added 386 documents to vector database
+2025-08-11 14:34:43.720 | INFO     | main_dynamic_kb:_process_rss_feeds:248 - Added 386 RSS article documents
+2025-08-11 14:34:43.989 | INFO     | vector_store:backup_database:291 - Successfully backed up database to: F:\Task-6\dynamic_kb\backup_20250811_143443\vector_database_backup.json
+2025-08-11 14:34:43.993 | INFO     | main_dynamic_kb:_backup_database:261 - Database backup completed successfully
+2025-08-11 14:34:43.994 | INFO     | main_dynamic_kb:update_knowledge_base:146 - Knowledge base update complete - Added 386 new items
+2025-08-11 14:35:08.066 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what are javascript datatypes...
+2025-08-11 14:35:08.067 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'what are javascript datatypes' returned 0 results
+2025-08-11 14:35:20.217 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is artifical intelligenc...
+2025-08-11 14:35:20.218 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'what is artifical intelligenc' returned 0 results
+2025-08-11 14:35:25.335 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is artifical intelligence...
+2025-08-11 14:35:25.336 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'what is artifical intelligence' returned 0 results
+2025-08-11 14:35:27.393 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is artifical intelligence...
+2025-08-11 14:35:27.394 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'what is artifical intelligence' returned 0 results
+2025-08-11 14:35:35.773 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is nlp...
+2025-08-11 14:35:35.774 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'what is nlp' returned 0 results
+2025-08-11 14:35:58.573 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-11 14:35:58.574 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-11 14:35:58.575 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-11 14:37:18.413 | INFO     | main_dynamic_kb:export_knowledge_base:395 - Knowledge base exported to: F:\Task-6\dynamic_kb\kb_export_20250811_143718.json
+2025-08-11 14:37:21.600 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is nlp...
+2025-08-11 14:37:21.601 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'what is nlp' returned 0 results
+2025-08-11 14:37:30.038 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: what is natural language processing...
+2025-08-11 14:37:30.039 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'what is natural language processing' returned 0 results
+2025-08-11 14:38:42.566 | INFO     | vector_store:add_documents:99 - Successfully added 126 documents to vector database
+2025-08-11 14:38:42.573 | INFO     | main_dynamic_kb:add_document_from_text:286 - Added document from text: 126 chunks
+2025-08-11 14:38:57.898 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: world war allies...
+2025-08-11 14:38:57.899 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'world war allies' returned 0 results
+2025-08-11 14:39:05.786 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: world war two...
+2025-08-11 14:39:05.788 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'world war two' returned 0 results
+2025-08-11 14:39:19.485 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: course of the war...
+2025-08-11 14:39:19.486 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'course of the war' returned 0 results
+2025-08-11 14:39:30.325 | INFO     | main_dynamic_kb:refresh_knowledge_base:370 - Manual knowledge base refresh triggered
+2025-08-11 14:39:30.331 | INFO     | main_dynamic_kb:update_knowledge_base:109 - Starting knowledge base update...
+2025-08-11 14:39:30.333 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-11 14:39:30.334 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-11 14:39:30.336 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-11 14:39:30.336 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Artificial_intelligence
+2025-08-11 14:39:31.338 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Machine_learning
+2025-08-11 14:39:32.340 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Natural_language_processing
+2025-08-11 14:39:33.342 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-11 14:39:33.521 | WARNING  | web_scraper:scrape_rss_feed:219 - RSS feed may have issues: https://rss.cnn.com/rss/edition.rss
+2025-08-11 14:39:33.523 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-11 14:39:34.526 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-11 14:39:34.944 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-11 14:39:35.946 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-11 14:39:36.641 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-11 14:39:37.645 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-11 14:39:38.123 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-11 14:39:39.289 | INFO     | vector_store:backup_database:291 - Successfully backed up database to: F:\Task-6\dynamic_kb\backup_20250811_143939\vector_database_backup.json
+2025-08-11 14:39:39.292 | INFO     | main_dynamic_kb:_backup_database:261 - Database backup completed successfully
+2025-08-11 14:39:39.295 | INFO     | main_dynamic_kb:update_knowledge_base:146 - Knowledge base update complete - Added 0 new items
+2025-08-11 14:39:47.483 | INFO     | vector_store:search_similar:151 - Found 0 similar documents for query: background of the war...
+2025-08-11 14:39:47.484 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'background of the war' returned 0 results
+2025-08-11 14:40:08.289 | INFO     | vector_store:add_documents:99 - Successfully added 126 documents to vector database
+2025-08-11 14:40:08.292 | INFO     | main_dynamic_kb:add_document_from_text:286 - Added document from text: 126 chunks
+2025-08-11 14:40:21.400 | INFO     | main_dynamic_kb:refresh_knowledge_base:370 - Manual knowledge base refresh triggered
+2025-08-11 14:40:21.402 | INFO     | main_dynamic_kb:update_knowledge_base:109 - Starting knowledge base update...
+2025-08-11 14:40:21.405 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\JS Notes.pdf
+2025-08-11 14:40:21.410 | INFO     | doc_processor:process_file:211 - File already processed: F:\Task-6\dynamic_kb\data\documents\NIPS-2017-attention-is-all-you-need-Paper.pdf
+2025-08-11 14:40:21.411 | INFO     | doc_processor:process_directory:258 - Processed 0 documents from F:\Task-6\dynamic_kb\data\documents
+2025-08-11 14:40:21.412 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Artificial_intelligence
+2025-08-11 14:40:22.416 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Machine_learning
+2025-08-11 14:40:23.417 | INFO     | web_scraper:scrape_webpage:115 - URL already processed: https://en.wikipedia.org/wiki/Natural_language_processing
+2025-08-11 14:40:24.423 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-11 14:40:24.680 | WARNING  | web_scraper:scrape_rss_feed:219 - RSS feed may have issues: https://rss.cnn.com/rss/edition.rss
+2025-08-11 14:40:24.682 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://rss.cnn.com/rss/edition.rss
+2025-08-11 14:40:25.685 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-11 14:40:26.200 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://feeds.bbci.co.uk/news/rss.xml
+2025-08-11 14:40:27.201 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-11 14:40:27.762 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.AI
+2025-08-11 14:40:28.764 | INFO     | web_scraper:scrape_rss_feed:214 - Scraping RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-11 14:40:29.218 | INFO     | web_scraper:scrape_rss_feed:257 - Scraped 0 articles from RSS feed: https://arxiv.org/rss/cs.LG
+2025-08-11 14:40:30.404 | INFO     | vector_store:backup_database:291 - Successfully backed up database to: F:\Task-6\dynamic_kb\backup_20250811_144030\vector_database_backup.json
+2025-08-11 14:40:30.408 | INFO     | main_dynamic_kb:_backup_database:261 - Database backup completed successfully
+2025-08-11 14:40:30.409 | INFO     | main_dynamic_kb:update_knowledge_base:146 - Knowledge base update complete - Added 0 new items
+2025-08-11 14:40:31.563 | INFO     | vector_store:search_similar:151 - Found 1 similar documents for query: when did the world war 2 start...
+2025-08-11 14:40:31.564 | INFO     | main_dynamic_kb:search_knowledge_base:271 - Search query: 'when did the world war 2 start' returned 1 results

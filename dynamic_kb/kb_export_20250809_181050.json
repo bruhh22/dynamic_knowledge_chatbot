@@ -1,0 +1,52 @@
+{
+  "export_timestamp": "2025-08-09T18:10:50.878147",
+  "system_stats": {
+    "system": {
+      "environment": "Local",
+      "base_directory": "F:\\Task-6\\dynamic_kb",
+      "last_update": "2025-08-09T18:09:45.004938",
+      "total_updates": 3
+    },
+    "vector_database": {
+      "total_documents": 613,
+      "unique_sources": 1,
+      "file_types": [],
+      "collection_name": "dynamic_knowledge_base",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "database_path": "F:\\Task-6\\dynamic_kb\\embeddings\\chroma_db"
+    },
+    "document_processing": {
+      "total_processed_files": 1,
+      "cache_location": "F:\\Task-6\\dynamic_kb\\cache\\processed_files.txt",
+      "supported_extensions": [
+        ".txt",
+        ".pdf",
+        ".docx",
+        ".md",
+        ".html",
+        ".csv"
+      ],
+      "chunk_size": 1000,
+      "chunk_overlap": 200
+    },
+    "web_scraping": {
+      "total_processed_urls": 31,
+      "cache_location": "F:\\Task-6\\dynamic_kb\\cache\\processed_urls.json",
+      "selenium_available": true,
+      "rss_feeds_count": 4,
+      "request_delay": 1,
+      "timeout": 30
+    },
+    "processing_stats": {
+      "total_documents_processed": 89,
+      "total_updates": 3,
+      "last_update": "2025-08-09T18:09:45.004938",
+      "errors": []
+    }
+  },
+  "config": {
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "chunk_size": 1000,
+    "chunk_overlap": 200
+  }
+}
